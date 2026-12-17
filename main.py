@@ -14,6 +14,10 @@ ENTRY = (
 )
 
 
+ENTRY_WORDS = len(ENTRY.split())
+assert ENTRY_WORDS <= 25, ENTRY_WORDS
+
+
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
@@ -22,3 +26,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+# Cat resignation kept to one sentence within the word limit.
+# Formal resignation tone kept playful.
